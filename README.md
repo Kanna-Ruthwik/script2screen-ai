@@ -2,6 +2,7 @@
 
 **Script2Screen AI** is a web application that transforms your written stories or scripts into AI-generated visual storyboards. Users can generate scenes in different styles and preview them directly in the browser.  
 
+[Watch Storyboard Demo Video](https://drive.google.com/file/d/19pbPSUsrmKWkN29E1ebNr_xlLt6hnAQt/preview)
 ---
 
 ## Features
